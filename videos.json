@@ -1,5 +1,17 @@
 [
   {
+    "id": "abre-mis-ojos-oh-cristo-danilo-montero",
+    "titulo": "Abre Mis Ojos Oh Cristo — Danilo Montero",
+    "url": "https://videos.cssoftware.org/abre-mis-ojos-oh-cristo-danilo-montero.mp4",
+    "nuevoHasta": "2027-01-01"
+  },
+  {
+    "id": "agnus-dei-marco-barrientos",
+    "titulo": "Agnus Dei — Marco Barrientos",
+    "url": "https://videos.cssoftware.org/agnus-dei-marco-barrientos.mp4",
+    "nuevoHasta": "2027-01-01"
+  },
+  {
     "id": "alaba-elevation-worship",
     "titulo": "Alaba (Praise) — Elevation Worship",
     "url": "https://videos.cssoftware.org/alaba-elevation-worship.mp4",
@@ -135,9 +147,21 @@
     "url": "https://videos.cssoftware.org/tu-amor-por-mi-marcos-witt.mp4"
   },
   {
+    "id": "tu-nombre-levantare",
+    "titulo": "Tu Nombre Levantaré",
+    "url": "https://videos.cssoftware.org/tu-nombre-levantare.mp4",
+    "nuevoHasta": "2027-01-01"
+  },
+  {
     "id": "ven-y-llena-esta-casa-vino-nuevo",
     "titulo": "Ven y Llena Esta Casa — Vino Nuevo",
     "url": "https://videos.cssoftware.org/ven-y-llena-esta-casa-vino-nuevo.mp4",
     "nuevoHasta": "2026-12-11"
+  },
+  {
+    "id": "vine-vino-nuevo",
+    "titulo": "Vine — Vino Nuevo",
+    "url": "https://videos.cssoftware.org/vine-vino-nuevo.mp4",
+    "nuevoHasta": "2027-01-01"
   }
 ]
