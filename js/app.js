@@ -5,6 +5,7 @@
     selection: document.getElementById("view-selection"),
     player: document.getElementById("view-player"),
     end: document.getElementById("view-end"),
+    predica: document.getElementById("view-predica"),
   };
 
   var grid = document.getElementById("grid");
@@ -48,6 +49,8 @@
       views[key].classList.toggle("active", key === name);
     });
   }
+
+  window.showAppView = showView; // lo usa js/predica.js
 
   likeBtn.addEventListener("click", function () {
     likeBtn.classList.toggle("liked");

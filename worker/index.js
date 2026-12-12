@@ -1,3 +1,7 @@
+import { handlePredica } from "./predica.js";
+
+export { PanelGate } from "./predica.js";
+
 const MODEL = "@cf/deepgram/aura-2-es";
 const MAX_TEXT = 2000;
 
@@ -12,6 +16,8 @@ export default {
   async fetch(request, env) {
     const url = new URL(request.url);
     if (url.pathname !== "/api/tts") {
+      const predica = await handlePredica(request, env, url);
+      if (predica) return predica;
       if (url.pathname.startsWith("/api/")) return error("Ruta no disponible.", 404);
       return env.ASSETS.fetch(request);
     }

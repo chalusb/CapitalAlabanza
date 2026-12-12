@@ -11,7 +11,7 @@
   <meta property="og:description" content="Selecciona y reproduce las alabanzas de Comunidad Capital, una tras otra y a pantalla completa." />
   <meta property="og:type" content="website" />
   <meta property="og:image" content="assets/logo-white.jpg" />
-  <link rel="stylesheet" href="css/style.css?v=new-songs-1" />
+  <link rel="stylesheet" href="css/style.css?v=predica-1" />
 </head>
 <body>
 
@@ -20,6 +20,7 @@
       <div class="header">
         <h1>Selecciona las alabanzas</h1>
         <button id="shuffle-btn" type="button" class="btn btn-shuffle">🔀 Sorpréndeme</button>
+        <button id="predica-btn" type="button" class="btn btn-predica" hidden>📖 Ir a la prédica</button>
       </div>
       <div id="grid"></div>
       <div class="footer-bar">
@@ -83,9 +84,27 @@
     </div>
   </section>
 
-  <script src="js/app.js?v=new-songs-1"></script>
+  <section id="view-predica" class="view" aria-label="Prédica">
+    <div id="predica-scroll" tabindex="-1"></div>
+    <p id="predica-hint" role="status" aria-live="polite"></p>
+    <div id="predica-controls">
+      <button id="predica-close" type="button" class="ctrl-btn" aria-label="Volver a las alabanzas" tabindex="-1">
+        <svg viewBox="0 0 24 24"><path d="M6 6L18 18M18 6L6 18" stroke="#fff" stroke-width="2.5" stroke-linecap="round" fill="none"/></svg>
+      </button>
+      <button id="predica-zoom" type="button" class="ctrl-btn" aria-label="Cambiar tamaño de letra" tabindex="-1">A+</button>
+      <button id="predica-up" type="button" class="ctrl-btn" aria-label="Subir" tabindex="-1">
+        <svg viewBox="0 0 24 24"><path d="M5 15l7-7 7 7" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg>
+      </button>
+      <button id="predica-down" type="button" class="ctrl-btn" aria-label="Bajar" tabindex="-1">
+        <svg viewBox="0 0 24 24"><path d="M5 9l7 7 7-7" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg>
+      </button>
+    </div>
+  </section>
+
+  <script src="js/app.js?v=predica-1"></script>
   <script src="js/tts.js?v=continuous-1"></script>
   <script src="js/bible.js?v=songs-shortcut-1"></script>
   <script src="js/back-to-songs.js"></script>
+  <script src="js/predica.js?v=predica-1"></script>
 </body>
 </html>

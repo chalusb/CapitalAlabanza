@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Panel de prédica — Comunidad Capital</title>
+  <meta name="robots" content="noindex, nofollow" />
+  <meta name="theme-color" content="#0b0f19" />
+  <link rel="icon" href="assets/logo-white.jpg" type="image/jpeg" />
+  <link rel="stylesheet" href="css/style.css?v=predica-1" />
+  <link rel="stylesheet" href="css/panel.css?v=predica-1" />
+</head>
+<body class="panel">
+  <main>
+    <h1>Panel de prédica</h1>
+
+    <p id="panel-loading">Cargando…</p>
+
+    <form id="login" hidden>
+      <label for="pin">Clave de 4 dígitos</label>
+      <input id="pin" type="password" inputmode="numeric" pattern="[0-9]*" maxlength="4" autocomplete="off" aria-describedby="login-message" />
+      <button class="btn btn-primary" type="submit">Entrar al panel</button>
+      <p id="login-message" class="message" role="alert"></p>
+    </form>
+
+    <div id="panel" hidden>
+      <section id="now" aria-labelledby="now-title">
+        <h2 id="now-title">En la tele</h2>
+        <div id="now-empty" hidden>
+          <p>Todavía no hay prédica. Sube el PDF y aparecerá el botón “Ir a la prédica” en la pantalla de alabanzas.</p>
+        </div>
+        <div id="now-card" hidden>
+          <img id="now-cover" alt="Primera página de la prédica" />
+          <div>
+            <p id="now-name"></p>
+            <p id="now-detail"></p>
+            <button id="remove" class="link-danger" type="button">Quitar de la tele</button>
+          </div>
+        </div>
+        <div id="confirm-remove" hidden>
+          <p>Se borrará de la tele y no se puede recuperar. Tu archivo original no se toca.</p>
+          <button id="remove-yes" class="btn btn-danger" type="button">Borrar prédica</button>
+          <button id="remove-no" class="btn btn-secondary" type="button">Conservarla</button>
+        </div>
+      </section>
+
+      <section id="choose">
+        <label id="file-label" class="btn btn-primary" for="file"><span id="file-text">Elegir PDF</span></label>
+        <input id="file" type="file" accept="application/pdf,.pdf" />
+        <p id="choose-help">Si está en Word, guárdalo o expórtalo primero como PDF.</p>
+      </section>
+
+      <section id="progress" hidden>
+        <p id="progress-text" role="status"></p>
+        <progress id="progress-bar" max="1" value="0" aria-labelledby="progress-text"></progress>
+        <p>No cierres esta página ni bloquees el celular.</p>
+      </section>
+
+      <section id="preview" hidden>
+        <h2>Así se verá en la tele</h2>
+        <div id="preview-screen" tabindex="0" aria-label="Vista previa, desliza para ver las páginas"></div>
+        <p id="preview-detail"></p>
+        <label for="title">Nombre de la prédica</label>
+        <input id="title" type="text" maxlength="120" autocomplete="off" />
+        <button id="publish" class="btn btn-primary" type="button">Mandar a la tele</button>
+        <button id="cancel" class="btn btn-secondary" type="button">Elegir otro PDF</button>
+      </section>
+
+      <p id="message" class="message" role="alert"></p>
+      <button id="logout" class="link" type="button">Salir del panel</button>
+    </div>
+  </main>
+
+  <div class="site-footer">
+    <span>Desarrollado por <a href="https://www.cssoftware.org/" target="_blank" rel="noopener">CSSoftware ↗</a></span>
+  </div>
+
+  <script type="module" src="js/panel.js?v=predica-1"></script>
+</body>
+</html>

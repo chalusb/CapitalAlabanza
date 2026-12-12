@@ -218,6 +218,113 @@ html, body {
   font-size: clamp(14px, 1.5vw, 26px);
 }
 
+.btn-predica {
+  background: var(--bg-card);
+  border-color: var(--accent);
+  color: var(--accent);
+  margin: 1vh 0 0 0.6em;
+  font-size: clamp(14px, 1.5vw, 26px);
+}
+
+/* ---------- Predica ---------- */
+
+#view-predica {
+  position: fixed;
+  inset: 0;
+  z-index: 30;
+  min-height: 0;
+  background: #000;
+}
+
+#predica-scroll {
+  flex: 1;
+  min-height: 0;
+  overflow-x: hidden;
+  overflow-y: auto;
+  outline: none;
+  scrollbar-width: none;
+}
+
+#predica-scroll::-webkit-scrollbar {
+  display: none;
+}
+
+.predica-page {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.predica-sheet {
+  flex: none;
+  background: #ffffff;
+}
+
+.predica-sheet img {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+#predica-hint {
+  position: absolute;
+  left: 50%;
+  bottom: 4vh;
+  transform: translateX(-50%);
+  max-width: 90vw;
+  margin: 0;
+  padding: 0.6em 1.2em;
+  border-radius: 14px;
+  background: rgba(11, 15, 25, 0.9);
+  color: var(--text);
+  font-size: clamp(15px, 1.6vw, 30px);
+  font-weight: 600;
+  text-align: center;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.2s ease;
+}
+
+#predica-hint.visible {
+  opacity: 1;
+}
+
+/* Solo aparecen con mouse, dedo o el cursor de Silk; con flechas no estorban */
+#predica-controls {
+  position: absolute;
+  right: 2vw;
+  top: 3vh;
+  bottom: 3vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  gap: 14px;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.2s ease;
+}
+
+#predica-controls.visible {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+#predica-controls .ctrl-btn {
+  width: 64px;
+  height: 64px;
+  min-width: 0;
+  min-height: 0;
+  background: rgba(11, 15, 25, 0.8);
+  color: #ffffff;
+  font-size: 22px;
+  font-weight: 700;
+}
+
+#predica-close {
+  margin-bottom: auto;
+}
+
 /* ---------- Player view ---------- */
 
 #view-player {

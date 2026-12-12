@@ -1,0 +1,224 @@
+/* Panel del pastor: pensado para usarse con una mano en el celular */
+.panel {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  min-height: 100dvh;
+  font-size: 17px;
+  line-height: 1.5;
+}
+
+.panel main {
+  flex: 1;
+  width: 100%;
+  max-width: 520px;
+  margin: 0 auto;
+  padding: 32px 20px 48px;
+}
+
+.panel h1 {
+  margin: 0 0 24px;
+  color: var(--accent);
+  font-size: 28px;
+  line-height: 1.2;
+}
+
+.panel h2 {
+  margin: 0 0 12px;
+  font-size: 19px;
+}
+
+.panel p {
+  margin: 0 0 12px;
+}
+
+.panel section {
+  margin-bottom: 32px;
+}
+
+.panel .btn {
+  display: block;
+  width: 100%;
+  min-height: 56px;
+  margin-top: 12px;
+  padding: 12px 20px;
+  border-width: 3px;
+  font-size: 18px;
+  text-align: center;
+}
+
+.panel .btn:focus {
+  transform: none;
+}
+
+.panel .btn:disabled {
+  opacity: 0.6;
+}
+
+.panel .btn-danger {
+  background: var(--danger);
+  color: #ffffff;
+}
+
+.panel label:not(.btn) {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: 600;
+}
+
+.panel input[type="text"],
+.panel input[type="password"] {
+  width: 100%;
+  min-height: 56px;
+  padding: 8px 16px;
+  border: 2px solid #6b7690;
+  border-radius: 14px;
+  background: var(--bg-card);
+  color: var(--text);
+  font: inherit;
+  font-size: 18px;
+}
+
+.panel #pin {
+  font-size: 32px;
+  letter-spacing: 0.6em;
+  text-align: center;
+  text-indent: 0.6em;
+}
+
+.panel input:focus {
+  outline: none;
+  border-color: var(--focus-ring);
+}
+
+/* El input real se esconde a la vista, no al teclado ni al lector de pantalla */
+.panel #file {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  opacity: 0;
+}
+
+.panel #choose:focus-within .btn {
+  border-color: var(--focus-ring);
+}
+
+#choose-help,
+#now-detail,
+#now-empty,
+#progress p:last-child,
+#preview-detail {
+  color: var(--text-dim);
+}
+
+#choose-help {
+  margin-top: 12px;
+}
+
+#now-card {
+  display: flex;
+  gap: 16px;
+  padding: 16px;
+  border-radius: 14px;
+  background: var(--bg-card);
+}
+
+#now-card > div {
+  min-width: 0;
+}
+
+#now-cover {
+  flex: none;
+  width: 88px;
+  height: 114px;
+  border-radius: 6px;
+  background: #ffffff;
+  object-fit: cover;
+  object-position: top;
+}
+
+#now-name {
+  margin-bottom: 4px;
+  font-weight: 700;
+  overflow-wrap: anywhere;
+}
+
+#now-detail {
+  font-size: 15px;
+}
+
+#confirm-remove {
+  margin-top: 16px;
+}
+
+.link,
+.link-danger {
+  min-height: 44px;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--text-dim);
+  font: inherit;
+  font-size: 16px;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  cursor: pointer;
+}
+
+.link-danger {
+  color: #ff9c8f;
+}
+
+.link:focus-visible,
+.link-danger:focus-visible {
+  outline: 3px solid var(--focus-ring);
+  outline-offset: 4px;
+}
+
+.message:empty {
+  display: none;
+}
+
+.message {
+  margin: 16px 0;
+  color: #ffb4a9;
+  font-weight: 600;
+}
+
+.message.good {
+  color: var(--new);
+}
+
+#progress-bar {
+  display: block;
+  width: 100%;
+  height: 12px;
+  margin-bottom: 12px;
+  accent-color: var(--accent);
+}
+
+/* Misma proporcion y mismo acomodo que la tele */
+#preview-screen {
+  aspect-ratio: 16 / 9;
+  margin-bottom: 12px;
+  overflow-x: hidden;
+  overflow-y: auto;
+  border: 3px solid #35415d;
+  border-radius: 10px;
+  background: #000;
+}
+
+#preview-screen img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+#preview-screen img.landscape {
+  height: 100%;
+  object-fit: contain;
+}
+
+#title {
+  margin-bottom: 4px;
+}

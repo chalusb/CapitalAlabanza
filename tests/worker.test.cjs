@@ -1,7 +1,6 @@
 const { test } = require('node:test');
 const assert = require('node:assert/strict');
-const { readFileSync } = require('node:fs');
-const worker = import('data:text/javascript;base64,' + readFileSync('worker/index.js').toString('base64'));
+const worker = import('../worker/index.js');
 const request = (body = {text: 'Jehová es mi pastor.'}, headers = {}) => new Request('https://example.org/api/tts', {
   method: 'POST', headers: {'Content-Type': 'application/json', ...headers}, body: JSON.stringify(body)
 });

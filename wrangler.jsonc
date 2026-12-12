@@ -7,5 +7,9 @@
     "binding": "ASSETS",
     "run_worker_first": ["/api/*"]
   },
-  "ai": { "binding": "AI" }
+  "ai": { "binding": "AI" },
+  // Mismo bucket de los videos; la predica solo usa la carpeta "predica/".
+  "r2_buckets": [{ "binding": "VIDEOS", "bucket_name": "videosalabanzas" }],
+  "durable_objects": { "bindings": [{ "name": "PANEL", "class_name": "PanelGate" }] },
+  "migrations": [{ "tag": "v1", "new_sqlite_classes": ["PanelGate"] }]
 }
